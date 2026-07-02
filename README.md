@@ -1,1 +1,14 @@
-# ai-skill-registry
+ai-skill-registry/
+  AGENTS.md
+  skills/
+    fcn-analysis/
+      SKILL.md
+      metadata.json
+    excel-dashboard/
+      SKILL.md
+      metadata.json
+    notion-investment-research/
+      SKILL.md
+      metadata.json
+  registry.json
+  README.md
